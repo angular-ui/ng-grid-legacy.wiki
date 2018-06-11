@@ -45,9 +45,9 @@ When an editable cell gets focus, this event is broadcast by the ngCellHasFocus 
 
  ```javascript
       scope.$on('ngGridEventStartCellEdit', function () {
-                 elm.focus();
-                 elm.select();
-             });
+          elm.focus();
+          elm.select();
+     });
  ```
  
  ### ngGridEventEndCellEdit
