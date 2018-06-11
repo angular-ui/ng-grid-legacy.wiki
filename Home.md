@@ -15,10 +15,9 @@ Check these out for the old ng-grid documentation:
 * [Plugins](https://github.com/angular-ui/ng-grid-legacy/wiki/Plugins)
 
 ***
-#### Submitting Issues ####
-A forkable starter template for duplicating issues is available here in a plunker: http://plnkr.co/edit/6I7luM
-
-However, **ng-grid is not longer maintained** and no issues will be fixed in this repository.
+#### Examples ####
+Check out some examples on plunker: 
+http://plnkr.co/edit/YeBqa8d6aD61in6YEiW5?p=preview
 
 ***
 #### Interested in Contributing or Building ng-grid yourself? ####
