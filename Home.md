@@ -17,7 +17,8 @@ Check these out for the old ng-grid documentation:
 ***
 #### Submitting Issues ####
 A forkable starter template for duplicating issues is available here in a plunker: http://plnkr.co/edit/6I7luM
-However, ng-grid is not longer maintained and no issues will be fixed in this repository.
+
+However, **ng-grid is not longer maintained** and no issues will be fixed in this repository.
 
 ***
 #### Interested in Contributing or Building ng-grid yourself? ####
