@@ -14,11 +14,11 @@
  * ```editableCellTemplate: true``` the template to use while editing
  * ```enableCellEdit: true``` allows the cell to use an edit template when focused (grid option enableCellSelection must be enabled)
  * ```cellEditableCondition: 'true'``` controls when to use the edit template on per-row basis using an angular expression (enableCellEdit must also be true for editing)
- * ```sortFn: function(a,b){return a > b}``` (see [Sorting and Filtering] (https://github.com/timothyswt/ng-grid/wiki/Sorting-and-Filtering)) It may be renamed to 'sortingAlgorithm'.
- * ```cellTemplate: ""```(see [Templating](https://github.com/timothyswt/ng-grid/wiki/Templating))
+ * ```sortFn: function(a,b){return a > b}``` (see [Sorting and Filtering] (https://github.com/angular-ui/ng-grid-legacy/wiki/Sorting)) It may be renamed to 'sortingAlgorithm'.
+ * ```cellTemplate: ""```(see [Templating](https://github.com/angular-ui/ng-grid-legacy/wiki/Templating))
  * ```cellClass: "userDefinedCSSClass"```
  * ```headerClass: "userDefinedCSSClass"```
- * ```headerCellTemplate: ""``` (see [Templating](https://github.com/timothyswt/ng-grid/wiki/Templating))
+ * ```headerCellTemplate: ""``` (see [Templating](https://github.com/angular-ui/ng-grid-legacy/wiki/Templating))
  * ```cellFilter``` string name for filter to use on the cell ('currency', 'date', etc..)
  * ```aggLabelFilter``` string name for filter to use on the aggregate label ('currency', 'date', etc..) defaults to cellFilter if not set.
  
