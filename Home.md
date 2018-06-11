@@ -17,6 +17,7 @@ Check these out for the old ng-grid documentation:
 ***
 #### Examples ####
 Check out some examples on plunker: 
+
 http://plnkr.co/edit/YeBqa8d6aD61in6YEiW5?p=preview
 
 ***
