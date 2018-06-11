@@ -58,6 +58,6 @@ When an editable cell gets focus, this event is broadcast by the ngCellHasFocus 
  From an editor directive
  ```javascript
      angular.element(elm).bind('blur', function () {
-                 scope.$emit('ngGridEventEndCellEdit');
-             });
+          scope.$emit('ngGridEventEndCellEdit');
+     });
  ```
